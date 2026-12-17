@@ -1,0 +1,25 @@
+{
+  "name": "IPA word hunt",
+  "short_name": "IPA Hunt",
+  "description": "Learn the International Phonetic Alphabet by swiping. See a word, trace its IPA. See the IPA, find the word. 80 seconds.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E4EBF5",
+  "theme_color": "#2546C9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
